@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-h3teboost"
+description = "MiniMax-H3 Qwen3-VL text encoder accelerator for ComfyUI (AMD ROCm / 24-32GB GPU): bit-exact Conv3d-to-Linear patch_embed, bit-exact chunked causal mask, and vision/LM precision controls."
+version = "1.0.0"
+license = { file = "LICENSE" }
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.urls]
+Repository = "https://github.com/IMUrFaher/ComfyUI-H3TEBoost"
+
+[tool.comfy]
+PublisherId = "imurfaher"
+DisplayName = "ComfyUI-H3TEBoost"
+Icon = ""
